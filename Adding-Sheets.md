@@ -12,7 +12,7 @@ Trying to add a third sheet, the 'new' is disabled.
 
 Open the schematic .sch file in a text editor
 
-At the bottom of the file, find <\/sheets> and paste the below text immediately above.
+At the bottom of the file, find <\/sheets> and paste the below text immediately above <\/sheets>.
 
 	<sheet>
 	<plain>
