@@ -27,7 +27,7 @@ At the bottom of the file, find <\/sheets> and paste the below text immediately 
 
 ## Tips
 
-You can past this multiple times, as each being a new additional sheet in schematics.
+You can paste this multiple times, as each being a new additional sheet in schematics.
 
 ## Examples
 
