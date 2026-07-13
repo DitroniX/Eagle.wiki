@@ -8,3 +8,5 @@ The Free, or rather forced downgraded, version of EAGLE has the following restri
 
 * Board layers - Restricted to 2 Layers
 
+Fortunately, workarounds can bypass these restrictions.
+
